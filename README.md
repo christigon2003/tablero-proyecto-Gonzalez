@@ -2,7 +2,7 @@
 Tablero en solara que analiza el archivo csv UniversalBanks mostrando el análisis que se le realizó a este archivo con lo aprendido de Inteligencia de Negocios (BI)
 # Tablero de Inteligencia de Negocios — Propensión a Préstamos Personales (Universal Bank)
 
-- **URL pública del tablero:** https://[tu-servicio].onrender.com
+- **URL pública del tablero:** https://proyecto-final-gonzalez.onrender.com
 - **Repositorio público:** https://github.com/christigon2003/tablero-proyecto-Gonzalez
 
 ---
