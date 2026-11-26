@@ -82,3 +82,9 @@ Tablero en solara que analiza el archivo csv UniversalBanks mostrando el anális
    ```bash
    git clone [https://github.com/christigon2003/tablero-proyecto-Gonz-lez.git](https://github.com/christigon2003/tablero-proyecto-Gonz-lez.git)
    cd tablero-proyecto-Gonz-lez
+## 6. Proceso y uso de IA
+- Proceso seguido: Adquisición y revisión del archivo UniversalBank.csv, eliminación de columnas identificadoras (ID, ZIP Code), modularización de la limpieza (datos_proyecto.py), definición y doble verificación del KPI (kpis_proyecto.py), diseño de gráficos con escala fija desde cero (vista_proyecto.py), validación del modelo predictivo en test (prediccion.py), integración en Solara (app.py) y despliegue mediante Docker en Render.
+
+- Declaración de uso de IA: Se utilizó Gemini como asistente de apoyo técnico para depurar errores de despliegue en Render (numpy==2.5.2 con Python 3.12 y rutas de archivo sensibles a mayúsculas en Linux), estructurar los componentes reactivos de Solara y revisar las validaciones de limpieza.
+
+- Cambios realizados por el autor: Adapté todas las variables, filtros, KPIs, títulos con conclusiones y métricas al conjunto de datos UniversalBank.csv real, ajusté las rutas del Dockerfile según la estructura de mi repositorio y verifiqué manualmente cada cálculo y prueba de despliegue.
